@@ -115,7 +115,7 @@ If you use this code or data in your research, please cite:
 
 ## Related Publication
 
-> J. Ali, S. Patil, L. Verma, and H. Al-Asaad, "Efficient Simulation-Based Verification Using High-Level Design Error Models," *2025 IEEE International Conference on Electro-Information Technology (IEMCON)*, 2025.
+> J. Ali, F. Tan, A. Sanchez, S. Patil and H. Al-Asaad, "Efficient Simulation-Based Verification Using High-Level Design Error Models," 2025 IEEE 16th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON), Berkeley, CA, USA, 2025, pp. 0224-0230, doi: 10.1109/IEMCON67450.2025.11381209. keywords: {Measurement;Fault detection;Mobile communication;Vectors;Hardware;Logic;Information technology;Hardware design languages;Optimization;Testing;high-level testing;functional verification;directed testing;random testing;fault injection;ALU;mutation-based testing;digital design validation},
 
 ## License
 
